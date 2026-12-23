@@ -1,3 +1,8 @@
+# This project is now archived.
+This project's main functionality has been integrated into randovania, making this project obsolete.
+
+---
+
 # Randovania Spoiler Log Parser
 Reads a spoiler file produced by [Randovania](https://github.com/randovania/randovania), and returns a view of items. The purpose of this tool is to make spoiler logs easily and quickly readable, primarily for spoiler log races.
 
